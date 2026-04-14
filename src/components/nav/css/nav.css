@@ -1,0 +1,19 @@
+.nav {
+  display: flex;
+  gap: 3.5rem;
+  font-size: 24px;
+  
+  
+}
+
+.link {
+  text-decoration: none;
+  color: #34A7FF;
+}
+
+.header {
+  display: flex;
+  gap: 120px;
+  align-items: center;
+ 
+}

@@ -1,0 +1,19 @@
+.language-switch {
+    width: 70px;
+    height: 30px;
+    border-radius: 15px;
+    padding-right: 50px;
+    border:none ;
+}
+
+.settings {
+    width: 230px;
+    height: 40px;
+    border-radius: 15px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding-left: 10px;
+    background-color: #FAFAFA;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+}

@@ -1,0 +1,5 @@
+#root {
+  max-width: 1200px;
+  margin: 0 auto;   /* центр */
+  padding: 0 20px;  /* відступи по боках */
+}
