@@ -1,43 +1,41 @@
 import { Link } from "react-router-dom";
-import './css/toggle-button.css'
-import './css/nav.css'
-import './css/settings.css'
+import "./css/toggle-button.css";
+import "./css/nav.css";
+import "./css/settings.css";
+import { useTheme } from "../ThemeContext";
 
 export default function Nav() {
-    return (
-        <div className="header">
-            <div>
-            <Link to="/"><img src="/src/svg/Logo.svg" alt="Logo" /></Link>
-            </div>
-            <nav className="nav">
-                <Link to="/" className="link">Home</Link>
-                <Link to="/test" className="link">Test</Link>
-                <Link to="/game" className="link">Game</Link>
-                <Link to="/auth" className="link">Sign up</Link>
-            </nav>
+  const { darkMode, toggleTheme } = useTheme();
 
-            <div className="settings">
-                <div>
-                    {/*language switch*/}
-                    <button className="language-switch">
-                        <img src="/src/svg/language.svg" alt="language-changer" />
-                    </button>
-                </div>
+  return (
+    <div className="header" style={{display:"flex", justifyContent:"space-around"}}>
+      <div style={{paddingTop:"5px"}}>
+        <Link to="/">
+          <img src="/src/svg/Logo.svg" alt="Logo" />
+        </Link>
+      </div>
 
-                <div className="toggle-container"> 
+      <nav className="nav" style={{}}>
+        <Link to="/" className="link">Home</Link>
+        <Link to="/test" className="link">Test</Link>
+      </nav>
 
-                    <img src="/src/svg/Sun.svg" alt="sun" />
+      <div className="settings" >
+        <div className="toggle-container">
+          <img src="/src/svg/Sun.svg" alt="sun" />
 
-                    {/* light mode/black mode */}
-                    <label className="switch">
-                        <input type="checkbox" />
-                        <span className="slider"></span> 
-                    </label>
+          <label className="switch">
+            <input
+              type="checkbox"
+              checked={darkMode}
+              onChange={toggleTheme}
+            />
+            <span className="slider"></span>
+          </label>
 
-                    <img src="/src/svg/Moon Symbol.svg" alt="moon" />
-
-                </div>
-            </div>
+          <img src="/src/svg/Moon Symbol.svg" alt="moon" />
         </div>
-    )
+      </div>
+    </div>
+  );
 }

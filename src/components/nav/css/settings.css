@@ -1,19 +1,48 @@
 .language-switch {
-    width: 70px;
-    height: 30px;
-    border-radius: 15px;
-    padding-right: 50px;
-    border:none ;
+  width: 70px;
+  height: 30px;
+  border-radius: 15px;
+  padding-right: 50px;
+  border: none;
 }
 
 .settings {
-    width: 230px;
-    height: 40px;
-    border-radius: 15px;
-    display: flex;
-    gap: 20px;
-    align-items: center;
-    padding-left: 10px;
-    background-color: #FAFAFA;
-    border: 1px solid rgba(0, 0, 0, 0.3);
+  width: fit-content;
+  height: 40px;
+  border-radius: 15px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 3px;
+
+  background-color: var(--settings-bg);
+  border: 1px solid var(--settings-border);
+  box-shadow: var(--settings-glow);
+
+  transition: 0.3s;
+}
+
+.settings:hover {
+  box-shadow: var(--settings-glow-hover);
+}
+
+.toggle-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.toggle-container img {
+  width: 20px;
+  height: 20px;
+  transition: 0.3s;
+  filter: brightness(0) saturate(100%);
+}
+
+:root[data-theme="light"] .toggle-container img {
+  filter: brightness(0) saturate(100%);
+}
+
+:root[data-theme="dark"] .toggle-container img {
+  filter: brightness(0) invert(1);
 }

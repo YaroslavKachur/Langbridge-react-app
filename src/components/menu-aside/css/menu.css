@@ -1,0 +1,112 @@
+.menu {
+    background-color: #2B2B2B;
+    height: fit-content; 
+    width: 240px;
+    border-radius: 30px;
+    margin: 0 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 0;
+}
+
+.section {
+    font-size: 20px;
+    color: whitesmoke;
+    background-color: #4A4A4A;
+    display: flex;
+    justify-content: center;
+    
+    width: 225px;
+    border-radius: 15px;
+    padding: 10px 0 10px 0 ;
+}
+
+.section--open {
+    border-radius: 15px 15px 0 0;
+}
+
+.accordion {
+    background-color: #4A4A4A;
+    color: whitesmoke;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    width: 225px;
+    border-radius: 15px;
+    padding: 8px 0;
+    cursor: pointer;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+}
+
+.content {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.4s ease, opacity 0.3s ease;
+    width: 225px;
+    background-color: #4A4A4A;
+    border-radius: 0 0 15px 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.content--open {
+    max-height: 300px;
+    opacity: 1;
+}
+
+.item a {
+    display: block;
+    color: whitesmoke;
+    padding: 8px 16px;
+    text-decoration: none;
+    font-size: 16px;
+    background-color: #6D6D6D;
+    border-radius: 15px;
+}
+
+.item a:hover {
+    background-color: #4a4a4a;
+}
+
+.arrow {
+    display: inline-block;
+    transition: transform 0.35s ease;
+    margin-left: 8px;
+}
+
+.arrow--up {
+    transform: rotate(180deg);
+}
+
+.arrow--down {
+    transform: rotate(0deg);
+}
+
+.dropdown {
+    background-color: #3a3a3a;
+    border-radius: 15px;
+    width: 225px;
+    overflow: hidden;
+}
+
+.dropdown div {
+    color: whitesmoke;
+    font-size: 18px;
+    padding: 10px 16px;
+    cursor: pointer;
+}
+
+.dropdown div:hover {
+    background-color: #4a4a4a;
+}
+
+a { text-decoration: none;
+color: whitesmoke; }

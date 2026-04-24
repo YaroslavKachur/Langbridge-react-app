@@ -1,5 +1,37 @@
 #root {
-  max-width: 1200px;
-  margin: 0 auto;   /* центр */
-  padding: 0 20px;  /* відступи по боках */
+  max-width: 90vw;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+
+  background: var(--bg);
+  background-attachment: fixed;
+
+  color: var(--text);
+  transition: background 0.3s, color 0.3s;
+}
+
+
+:root[data-theme="light"]{
+  --bg: #ffff;
+  --text: #111;
+
+  --settings-bg: #f5f5f5;
+  --settings-border: rgba(0, 0, 0, 0.3);
+  --settings-glow: none;
+}
+
+
+:root[data-theme="dark"] {
+  --bg: linear-gradient(135deg, #2c2c4f  0%, #151521 100%);
+  --text: #000000;
+
+  --settings-bg: #1e1e1e;
+  --settings-border: #ffffff;
+  --settings-glow: 0 0 6px rgba(255, 255, 255, 0.5);
 }
