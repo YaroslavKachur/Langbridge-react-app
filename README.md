@@ -1,16 +1,40 @@
-# React + Vite
+# LangBridge
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+LangBridge ist eine React-Anwendung zum Englischlernen.  
+Das Projekt entstand im Rahmen meiner Abschlussarbeit und zeigt mein Interesse an Frontend-Entwicklung, UI-Design und interaktiven Lernanwendungen.
 
-Currently, two official plugins are available:
+## Ziel des Projekts
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Das Ziel war, eine moderne und benutzerfreundliche Lernoberfläche zu entwickeln, mit der Nutzer Englisch-Inhalte übersichtlich und interaktiv lernen können.
 
-## React Compiler
+## Technologien
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- HTML
+- CSS
+- Vite
 
-## Expanding the ESLint configuration
+## Funktionen
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Übersichtliche Benutzeroberfläche
+- Interaktive Lernbereiche
+- Komponentenbasierte Struktur
+- Responsive Design
+- Eigene Gestaltung mit CSS
+
+## Was ich dabei gelernt habe
+
+- React-Komponenten strukturieren
+- State und Props besser verstehen
+- Benutzeroberflächen planen und umsetzen
+- Fehler im Code suchen und verbessern
+- Ein grösseres Projekt über längere Zeit aufbauen
+
+## Screenshots
+
+Hier später 2–4 Screenshots einfügen.
+
+## Live Demo
+
+Hier später Vercel- oder Netlify-Link einfügen.
