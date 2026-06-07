@@ -33,8 +33,9 @@ Das Ziel war, eine moderne und benutzerfreundliche Lernoberfläche zu entwickeln
 
 ## Screenshots
 
-Hier später 2–4 Screenshots einfügen.
+jetzt keine
 
 ## Live Demo
 
-Hier später Vercel- oder Netlify-Link einfügen.
+jetzt keine
+
